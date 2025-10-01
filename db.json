@@ -1,0 +1,77 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "roomNumber": "101",
+      "type": "Single",
+      "price": 100,
+      "available": true,
+      "description": "A cozy single room with a beautiful view of the garden.",
+      "amenities": ["WiFi", "Air Conditioning", "TV"]
+    },
+    {
+      "id": 2,
+      "roomNumber": "102",
+      "type": "Double",
+      "price": 150,
+      "available": true,
+      "description": "A spacious double room with a king-size bed.",
+      "amenities": ["WiFi", "Air Conditioning", "TV", "Mini Bar"]
+    },
+    {
+      "id": 3,
+      "roomNumber": "103",
+      "type": "Suite",
+      "price": 250,
+      "available": false,
+      "description": "A luxurious suite with a living room, two bedrooms, and a jacuzzi.",
+      "amenities": ["WiFi", "Air Conditioning", "TV", "Mini Bar", "Jacuzzi"]
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "roomId": 1,
+      "user": "John Doe",
+      "checkIn": "2025-10-01",
+      "checkOut": "2025-10-07",
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "roomId": 2,
+      "user": "Jane Smith",
+      "checkIn": "2025-10-05",
+      "checkOut": "2025-10-12",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "roomId": 3,
+      "user": "Michael Johnson",
+      "checkIn": "2025-10-10",
+      "checkOut": "2025-10-15",
+      "status": "cancelled"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "password": "password123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "jane_smith",
+      "password": "securePassword",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "username": "michael_johnson",
+      "password": "michael123",
+      "role": "user"
+    }
+  ]
+}
